@@ -39,7 +39,7 @@ jobs:
       run: |
         python app/main.py --version
         python app/main.py --help
-        python app/main.py echo hello 3
+        python app/main.py 'echo hello' -t 3 -i 0
 
     - name: Run unit tests
       run: |
